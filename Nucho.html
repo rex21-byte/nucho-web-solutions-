@@ -1,0 +1,1116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="description" content="Nucho Web Solutions - Professional website design, web development and digital solutions in Kenya.">
+
+<meta name="theme-color" content="#080808">
+
+<title>Nucho Web Solutions | Design. Innovate. Grow.</title>
+
+<style>
+:root {
+  --gold: #eeb72e;
+  --gold-light: #ffda68;
+  --black: #080808;
+  --dark: #111;
+  --card: #191919;
+  --white: #fff;
+  --grey: #aaa;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--black);
+  color: var(--white);
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: 88%;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+/* HEADER */
+
+header {
+  background: rgba(8,8,8,.97);
+  border-bottom: 1px solid #333;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand img {
+  width: 53px;
+  height: 53px;
+  object-fit: contain;
+}
+
+.brand-text {
+  color: var(--gold);
+  font-size: 16px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.brand-text small {
+  display: block;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-links a {
+  color: white;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 7px 12px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at center, #35230b 0%, #080808 70%);
+  padding: 65px 0;
+}
+
+.hero-logo {
+  width: 170px;
+  height: 170px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 15px #a97719);
+}
+
+.hero-tag {
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 75px);
+  line-height: 1.15;
+  margin: 18px 0;
+  font-weight: 900;
+}
+
+.hero p {
+  color: #ccc;
+  font-size: 17px;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg,#ffdf76,#d69b12);
+  color: #080808;
+  padding: 13px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin: 5px;
+  border: none;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 20px #b88623;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+}
+
+/* SECTIONS */
+
+section {
+  padding: 85px 0;
+}
+
+.section-tag {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-weight: bold;
+  font-size: 12px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 36px;
+  text-align: center;
+  margin: 10px 0 15px;
+}
+
+.section-desc {
+  text-align: center;
+  color: var(--grey);
+  max-width: 700px;
+  margin: 0 auto 40px;
+}
+
+/* ABOUT */
+
+.about {
+  background: #111;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-content img {
+  width: 100%;
+  max-width: 380px;
+  display: block;
+  margin: auto;
+  border-radius: 10px;
+}
+
+.about-content h3 {
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.about-content p {
+  color: #bbb;
+  margin-bottom: 15px;
+}
+
+/* SERVICES */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 22px;
+}
+
+.card {
+  background: var(--card);
+  padding: 27px;
+  border: 1px solid #333;
+  border-radius: 9px;
+  transition: .3s;
+}
+
+.card:hover {
+  border-color: var(--gold);
+  transform: translateY(-5px);
+}
+
+.card-icon {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #bbb;
+  font-size: 14px;
+}
+
+/* PROJECTS */
+
+.projects {
+  background: #111;
+}
+
+.project-card {
+  overflow: hidden;
+}
+
+.project-card h3 {
+  margin-top: 10px;
+}
+
+.project-type {
+  color: var(--gold);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.project-link {
+  display: inline-block;
+  color: var(--gold);
+  margin-top: 15px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* WHY CHOOSE US */
+
+.reasons {
+  background: #080808;
+}
+
+/* PROCESS */
+
+.process {
+  background: #111;
+}
+
+.step {
+  text-align: center;
+}
+
+.step-number {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: black;
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+}
+
+/* ENQUIRY */
+
+.enquiry {
+  background:
+    radial-gradient(ellipse at top, #30200b, #080808 70%);
+}
+
+.form-box {
+  max-width: 650px;
+  margin: auto;
+  background: #151515;
+  padding: 30px;
+  border: 1px solid #644b18;
+  border-radius: 12px;
+}
+
+.form-box label {
+  display: block;
+  color: var(--gold);
+  margin: 15px 0 6px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+  width: 100%;
+  background: #222;
+  border: 1px solid #444;
+  color: white;
+  padding: 14px;
+  border-radius: 5px;
+  font-size: 15px;
+  outline: none;
+  font-family: inherit;
+}
+
+.form-box input:focus,
+.form-box select:focus,
+.form-box textarea:focus {
+  border-color: var(--gold);
+}
+
+.form-box textarea {
+  resize: vertical;
+}
+
+.form-box button {
+  width: 100%;
+  margin: 22px 0 0;
+  font-size: 15px;
+}
+
+/* CONTACT */
+
+.contact {
+  text-align: center;
+  background: #111;
+}
+
+.contact p {
+  color: #bbb;
+  margin: 10px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #050505;
+  text-align: center;
+  padding: 35px 15px;
+  border-top: 1px solid #333;
+}
+
+footer img {
+  width: 65px;
+  margin-bottom: 10px;
+}
+
+footer p {
+  color: #999;
+  font-size: 13px;
+}
+
+.social {
+  margin: 18px 0;
+}
+
+.social a {
+  display: inline-block;
+  color: var(--gold);
+  margin: 5px 12px;
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 22px;
+  right: 20px;
+  width: 62px;
+  height: 62px;
+  background: #25D366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 31px;
+  font-weight: bold;
+  z-index: 9999;
+  box-shadow: 0 4px 18px #000;
+}
+
+/* MOBILE */
+
+@media(max-width:800px) {
+
+  .menu-btn {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    width: 100%;
+    background: #111;
+    flex-direction: column;
+    padding: 25px;
+    border-bottom: 1px solid var(--gold);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .hero {
+    min-height: 600px;
+  }
+}
+
+@media(max-width:520px) {
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 29px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero-logo {
+    width: 140px;
+    height: 140px;
+  }
+
+  .form-box {
+    padding: 20px;
+  }
+
+  .brand-text {
+    font-size: 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <div class="container navbar">
+
+    <a href="#home" class="brand">
+      <img src="nuc.jpg" alt="Nucho Web Solutions logo">
+      <div class="brand-text">
+        NUCHO
+        <small>WEB SOLUTIONS</small>
+      </div>
+    </a>
+
+    <button class="menu-btn" id="menuBtn"
+      aria-label="Open navigation menu">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#services">SERVICES</a>
+      <a href="#projects">PORTFOLIO</a>
+      <a href="#enquiry">ENQUIRY</a>
+      <a href="#contact">CONTACT</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container">
+
+    <img src="nut.jpg"
+      class="hero-logo"
+      alt="Nucho Web Solutions emblem">
+
+    <div class="hero-tag">
+      WE DESIGN • WE DEVELOP • WE DELIVER
+    </div>
+
+    <h1>
+      Turn Your Ideas Into a
+      <span class="gold">Digital Presence.</span>
+    </h1>
+
+    <p>
+      Professional websites and digital solutions
+      designed to help businesses, entrepreneurs and
+      personal brands grow online.
+    </p>
+
+    <a href="#projects" class="btn">EXPLORE OUR WORK</a>
+
+    <a href="#enquiry" class="btn btn-outline">HIRE US TODAY</a>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+  <div class="container">
+
+    <div class="section-tag">GET TO KNOW US</div>
+
+    <h2 class="section-title">
+      About <span class="gold">Nucho Web Solutions</span>
+    </h2>
+
+    <div class="about-content">
+
+      <div>
+        <img src="nuc.jpg"
+          alt="Nucho Web Solutions brand logo">
+      </div>
+
+      <div>
+        <h3>
+          We Bring Your <span class="gold">Ideas Online.</span>
+        </h3>
+
+        <p>
+          Nucho Web Solutions is a digital web-design brand
+          based in Kisumu, Kenya.
+        </p>
+
+        <p>
+          We help businesses, entrepreneurs and individuals
+          establish a professional online presence through
+          modern website design and digital solutions.
+        </p>
+
+        <p>
+          Our focus is creativity, functionality, mobile
+          responsiveness and customer satisfaction.
+        </p>
+
+        <a href="#enquiry" class="btn">START A PROJECT</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+  <div class="container">
+
+    <div class="section-tag">WHAT WE OFFER</div>
+
+    <h2 class="section-title">
+      Our <span class="gold">Services</span>
+    </h2>
+
+    <p class="section-desc">
+      Professional digital solutions to help your business
+      establish and strengthen its online presence.
+    </p>
+
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-icon">🌐</div>
+        <h3>Website Design</h3>
+        <p>
+          Professional websites for businesses,
+          organisations and personal brands.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">💻</div>
+        <h3>Web Development</h3>
+        <p>
+          Functional and responsive websites
+          built around your business requirements.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">📱</div>
+        <h3>Landing Pages</h3>
+        <p>
+          Attractive pages that introduce your
+          products, services and business.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔄</div>
+        <h3>Website Redesign</h3>
+        <p>
+          Improve the appearance, usability
+          and presentation of existing websites.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">📈</div>
+        <h3>Digital Marketing</h3>
+        <p>
+          Digital visibility and online promotion
+          solutions for growing businesses.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🛠️</div>
+        <h3>Tech Support</h3>
+        <p>
+          Website updates, maintenance and
+          technical assistance.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+
+<section class="projects" id="projects">
+  <div class="container">
+
+    <div class="section-tag">OUR CREATIVE WORK</div>
+
+    <h2 class="section-title">
+      Featured <span class="gold">Projects</span>
+    </h2>
+
+    <p class="section-desc">
+      Explore selected website concepts and portfolio work.
+    </p>
+
+    <div class="grid">
+
+      <div class="card project-card">
+        <div class="project-type">DEMONSTRATION PROJECT</div>
+        <h3>Safcom Loans Concept</h3>
+        <p>
+          An independent loan-application website
+          demonstration featuring a calculator,
+          application form and website layout.
+        </p>
+      
+
+      <div>
+        <img src="safcom.jpg"
+          alt="Safcom web loan-application">
+      </div>
+        <p>
+          <small>Not affiliated with Safaricom.</small>
+        </p>
+        <a href="safcom" class="project-link">
+          REQUEST A SIMILAR WEBSITE →
+        </a>
+      </div>
+
+      <div class="card project-card">
+        <div class="project-type">PERSONAL TV</div>
+        <h3>Nucho Tv</h3>
+        <p>
+          A television business website concept
+          showcasing media content across the globe.
+        </p>
+        <a href="#enquiry" class="project-link">
+         
+<a href="https://rex21-byte.github.io/Nucho.Tv/"
+   class="project-link"
+   target="_blank"
+   rel="noopener">
+  VIEW MY LIVE WEBSITE →
+</a>
+<p> REQUEST A SIMILAR WEBSITE →</p>
+        </a>
+      </div>
+
+      <div class="card project-card">
+        <div class="project-type">PERSONAL BRAND</div>
+        <h3>Emmanuel Muregi Portfolio</h3>
+        <p>
+          A personal portfolio concept demonstrating
+          web-design skills, services and personal branding.
+        </p>
+        <a href="#enquiry" class="project-link">
+          
+<a href="https://emmanuelmuregi.com.free"
+   class="project-link"
+   target="_blank"
+   rel="noopener">
+   VIEW MY LIVE WEBSITE →
+</a>
+
+        <p>  REQUEST A SIMILAR WEBSITE →</p>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="reasons">
+  <div class="container">
+
+    <div class="section-tag">OUR COMMITMENT</div>
+
+    <h2 class="section-title">
+      Why Choose <span class="gold">Nucho?</span>
+    </h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>✦ Creativity</h3>
+        <p>Modern and attractive digital experiences.</p>
+      </div>
+
+      <div class="card">
+        <h3>✦ Responsiveness</h3>
+        <p>Websites designed for phones, tablets and computers.</p>
+      </div>
+
+      <div class="card">
+        <h3>✦ Communication</h3>
+        <p>Clear communication throughout your project.</p>
+      </div>
+
+      <div class="card">
+        <h3>✦ Customer Focus</h3>
+        <p>Solutions built around your business needs.</p>
+      </div>
+
+      <div class="card">
+        <h3>✦ Professionalism</h3>
+        <p>Attention to detail and quality presentation.</p>
+      </div>
+
+      <div class="card">
+        <h3>✦ Support</h3>
+        <p>Assistance with website updates and improvements.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- OUR PROCESS -->
+
+<section class="process">
+  <div class="container">
+
+    <div class="section-tag">HOW WE WORK</div>
+
+    <h2 class="section-title">
+      Our <span class="gold">Process</span>
+    </h2>
+
+    <p class="section-desc">
+      From your first idea to your completed website.
+    </p>
+
+    <div class="grid">
+
+      <div class="card step">
+        <div class="step-number">1</div>
+        <h3>Consultation</h3>
+        <p>We understand your business and requirements.</p>
+      </div>
+
+      <div class="card step">
+        <div class="step-number">2</div>
+        <h3>Design</h3>
+        <p>We develop a design based on your vision.</p>
+      </div>
+
+      <div class="card step">
+        <div class="step-number">3</div>
+        <h3>Development</h3>
+        <p>We build and test your website.</p>
+      </div>
+
+      <div class="card step">
+        <div class="step-number">4</div>
+        <h3>Delivery</h3>
+        <p>We prepare your website for launch.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ENQUIRY FORM -->
+
+<section class="enquiry" id="enquiry">
+  <div class="container">
+
+    <div class="section-tag">LET'S TALK BUSINESS</div>
+
+    <h2 class="section-title">
+      Start Your <span class="gold">Project</span>
+    </h2>
+
+    <p class="section-desc">
+      Fill in the details below and send your enquiry
+      directly to Nucho Web Solutions through WhatsApp.
+    </p>
+
+    <form class="form-box" id="enquiryForm">
+
+      <label for="clientName">Your Full Name *</label>
+      <input type="text" id="clientName"
+        placeholder="Enter your name" required>
+
+      <label for="businessName">Business Name</label>
+      <input type="text" id="businessName"
+        placeholder="Enter your business name">
+
+      <label for="clientPhone">Your Phone Number</label>
+      <input type="tel" id="clientPhone"
+        placeholder="Your contact number">
+
+      <label for="service">Service Required *</label>
+
+      <select id="service" required>
+        <option value="">Select a service</option>
+        <option>Business Website</option>
+        <option>E-commerce Website</option>
+        <option>Landing Page</option>
+        <option>Personal Portfolio</option>
+        <option>Website Redesign</option>
+        <option>Digital Marketing</option>
+        <option>Technical Support</option>
+        <option>Other</option>
+      </select>
+
+      <label for="budget">Estimated Budget</label>
+
+      <select id="budget">
+        <option value="Not yet decided">Not yet decided</option>
+        <option>KSh 3,000 - 5,000</option>
+        <option>KSh 5,000 - 10,000</option>
+        <option>KSh 10,000 - 20,000</option>
+        <option>KSh 20,000 - 50,000</option>
+        <option>Above KSh 50,000</option>
+      </select>
+
+      <label for="details">Project Description *</label>
+
+      <textarea id="details" rows="5"
+        placeholder="Tell us what you want us to create..."
+        required></textarea>
+
+      <button type="submit" class="btn">
+        SEND ENQUIRY VIA WHATSAPP →
+      </button>
+
+      <p style="text-align:center;color:#999;font-size:12px;margin-top:12px">
+        Your WhatsApp application will open with your enquiry.
+      </p>
+
+    </form>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+  <div class="container">
+
+    <div class="section-tag">GET IN TOUCH</div>
+
+    <h2 class="section-title">
+      Let's Build Your <span class="gold">Digital Future.</span>
+    </h2>
+
+    <p>
+      Have an idea or need a professional website?
+      We are ready to discuss your project.
+    </p>
+
+    <p>📍Awasi, Kisumu, Kenya</p>
+
+    <p>
+      📞 +254 715 561 045
+    </p>
+
+    <p>
+      ✉ emmanuelmuregi@gmail.com
+    </p>
+
+    <a href="https://wa.me/254715561045"
+       target="_blank" rel="noopener"
+       class="btn">
+       CHAT WITH US
+    </a>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <img src="nuc.jpg??" alt="Nucho logo">
+
+  <h3 class="gold">NUCHO WEB SOLUTIONS</h3>
+
+  <p>WE DESIGN • WE DEVELOP • WE DELIVER</p>
+
+  <div class="social">
+    <a href="https://www.fb.com/l/6lp1kJRRR"
+       target="_blank" rel="noopener">Facebook</a>
+
+    <a href="https://www.instagram.com/nuchowebsolution/"
+       target="_blank" rel="noopener">Instagram</a>
+
+    <a href="https://www.tiktok.com/@nucho.bills"
+       target="_blank" rel="noopener">TikTok</a>
+  </div>
+
+  <p>Design. Innovate. Grow.</p>
+
+  <p style="margin-top:15px">
+    © <span id="year"></span> Nucho Web Solutions.
+    All Rights Reserved.
+  </p>
+
+</footer>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a href="https://wa.me/254715561045?text=Hello%20Nucho%20Web%20Solutions.%20I%20need%20your%20services."
+   class="whatsapp-float"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contact Nucho Web Solutions on WhatsApp">
+   ☎
+</a>
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+  navLinks.classList.toggle("active");
+
+  menuBtn.textContent =
+    navLinks.classList.contains("active") ? "✕" : "☰";
+});
+
+// CLOSE MENU AFTER CLICK
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", function() {
+    navLinks.classList.remove("active");
+    menuBtn.textContent = "☰";
+  });
+});
+
+// ENQUIRY FORM
+
+document.getElementById("enquiryForm")
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const name =
+    document.getElementById("clientName").value.trim();
+
+  const business =
+    document.getElementById("businessName").value.trim();
+
+  const phone =
+    document.getElementById("clientPhone").value.trim();
+
+  const service =
+    document.getElementById("service").value;
+
+  const budget =
+    document.getElementById("budget").value;
+
+  const details =
+    document.getElementById("details").value.trim();
+
+  if (!name || !service || !details) {
+    alert("Please complete all required fields.");
+    return;
+  }
+
+  const message =
+`NEW WEBSITE ENQUIRY
+------------------------
+Name: ${name}
+Business: ${business || "Not provided"}
+Customer Phone: ${phone || "Not provided"}
+Service: ${service}
+Budget: ${budget}
+
+Project Details:
+${details}
+
+Sent from Nucho Web Solutions website.`;
+
+  const whatsappURL =
+    "https://wa.me/254715561045?text=" +
+    encodeURIComponent(message);
+
+  window.open(whatsappURL, "_blank");
+
+});
+
+// CURRENT YEAR
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
